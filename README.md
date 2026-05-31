@@ -501,23 +501,6 @@ VITE_API_BASE_URL=http://localhost:5000
 
 ---
 
-# Demo & Walkthrough
-
-The walkthrough demonstrates:
-
-1. Candidate onboarding
-2. Hardware check
-3. Video interview recording
-4. Response submission
-5. Recruiter dashboard
-6. Candidate review
-7. Timeline events
-8. Video playback
-9. MongoDB persistence
-10. Architecture overview
-
----
-
 # Future Enhancements
 
 * AI-generated interview questions
@@ -535,3 +518,59 @@ The walkthrough demonstrates:
 # Conclusion
 
 HireLens AI demonstrates a complete end-to-end interview workflow built using the MERN stack. The platform provides candidates with a structured interview experience while giving recruiters a centralized interface for reviewing interview recordings, responses, and timeline events.
+
+---
+
+## Live Demo
+
+### Candidate Application
+
+Access the candidate interview platform:
+
+**URL:** https://hirelens-ai-xi.vercel.app/
+
+### Recruiter Dashboard
+
+Access the recruiter review dashboard:
+
+**URL:** https://hirelens-ai-xi.vercel.app/dashboard
+
+### Backend API
+
+Backend service hosted on Render:
+
+**URL:** https://hirelens-ai-bqqy.onrender.com
+
+---
+
+## Demo Walkthrough
+
+### Candidate Flow
+
+1. Open the application
+2. Enter candidate details
+3. Complete the hardware check
+4. Record interview responses
+5. Submit the interview
+6. View completion summary
+
+### Recruiter Flow
+
+1. Open the Recruiter Dashboard
+2. View candidate submissions
+3. Search and filter candidates
+4. Open candidate details
+5. Review interview responses
+6. Watch recorded interview videos
+7. View interview timeline events
+
+---
+
+## Deployment Information
+
+| Service  | Platform      | URL                                   |
+| -------- | ------------- | ------------------------------------- |
+| Frontend | Vercel        | https://hirelens-ai-xi.vercel.app/    |
+| Backend  | Render        | https://hirelens-ai-bqqy.onrender.com |
+| Database | MongoDB Atlas | Cloud Hosted                          |
+
